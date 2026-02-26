@@ -65,7 +65,7 @@
     "react-select": "^5.8.0",
     "react-toastify": "^10.0.5",
     "socket.io-client": "^4.8.1",
-    "swiper": "^11.2.8",
+    "swiper": "^12.1.2",
     "three": "^0.152.2",
     "typescript": "^5.7.3",
     "valtio": "^1.10.5",
